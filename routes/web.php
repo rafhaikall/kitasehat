@@ -2,7 +2,7 @@
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'welcome');
+//Route::view('/', 'welcome');
 
 Route::middleware('auth')->group(function () {
     Route::get('/dashboard', fn () => redirect(match (auth()->user()->role) {
